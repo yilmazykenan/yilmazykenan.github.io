@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Y. Kenan Yılmaz — Research and publications</title>
-  <meta name="description" content="Papers by Y. Kenan Yılmaz on tensor factorization, statistical divergences, Tweedie models, and probability geometry. Browse publications, open PDFs, or copy BibTeX citations.">
+  <meta name="description" content="Papers by Y. Kenan Yılmaz on tensor factorization, statistical divergences, Tweedie models, probability geometry and formal proofs. Browse publications, open PDFs, or copy BibTeX citations.">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=2">
   <script defer src="home.js?v=2"></script>
@@ -17,8 +17,32 @@
 <div class="content">
 <div class="tools" id="publications"><h2>Selected publications <small id="count" aria-live="polite"></small></h2>
 <div class="search" hidden><input type="search" aria-label="Search publications" placeholder="Search papers" id="q">
-<select id="topic" aria-label="Filter by topic"><option value="">All topics</option><option value="geometry">Geometry</option><option value="tensor">Factorization</option><option value="divergence">Divergences</option></select></div></div>
+<select id="topic" aria-label="Filter by topic"><option value="">All topics</option><option value="lean">Lean proofs</option><option value="probability">Probability</option><option value="geometry">Geometry</option><option value="tensor">Factorization</option><option value="divergence">Divergences</option></select></div></div>
 <div class="columns"><span>Year</span><span>Paper &amp; authors</span><span>Source</span><span>Links</span></div>
+<article id="rankRecovery" data-topic="lean probability">
+  <time>2026</time>
+  <div><h3><a href="https://github.com/yilmazykenan/rankRecovery">Recovering order statistics from count moments on a finite grid</a></h3><small>Y. Kenan Yılmaz</small></div>
+  <i><a href="https://github.com/yilmazykenan/rankRecovery/blob/main/RankRecovery.lean">Lean 4 proof</a></i>
+  <div class="links"><a href="https://github.com/yilmazykenan/rankRecovery/raw/refs/heads/main/RankRecovery.pdf" aria-label="PDF for Recovering order statistics from count moments on a finite grid">PDF</a><a href="https://github.com/yilmazykenan/rankRecovery/blob/main/RankRecovery.tex" aria-label="TeX for Recovering order statistics from count moments on a finite grid">TeX</a></div>
+  <template>@misc{yilmaz2026rank,
+  author = {Yılmaz, Y. Kenan},
+  title = {Recovering order statistics from count moments on a finite grid},
+  year = {2026},
+  url = {https://github.com/yilmazykenan/rankRecovery}
+}</template>
+</article>
+<article id="uniformCumulants" data-topic="lean probability">
+  <time>2026</time>
+  <div><h3><a href="https://yilmazykenan.github.io/uniformCumulants.pdf">Cumulants of the centered uniform distribution in Lean 4</a></h3><small>Y. Kenan Yılmaz</small></div>
+  <i><a href="UniformCumulants-1.1.0.zip">Lean 4 (ZIP)</a></i>
+  <div class="links"><a href="uniformCumulants.pdf" aria-label="PDF for Cumulants of the centered uniform distribution in Lean 4">PDF</a><a href="uniformCumulants.tex" aria-label="TeX for Cumulants of the centered uniform distribution in Lean 4">TeX</a></div>
+  <template>@misc{yilmaz2026uniform,
+  author = {Yılmaz, Y. Kenan},
+  title = {Cumulants of the centered uniform distribution in {Lean 4}},
+  year = {2026},
+  url = {https://yilmazykenan.github.io/uniformCumulants.pdf}
+}</template>
+</article>
 <article id="dccq" data-topic="geometry">
   <time>2026</time>
   <div><h3><a href="https://arxiv.org/abs/2609.17899">Generalized DCCQ: From Binary Quotients to Multinomial Simplex Geometry and Critical-Strip Coordinates</a></h3><small>Y. Kenan Yılmaz</small></div>
@@ -97,7 +121,7 @@
 }</template>
 </article>
 <p id="none" hidden>No matching papers. <button id="reset">Clear filters</button></p>
-<section id="research"><h2>Research</h2><p>Tensor factorization, statistical divergences, Tweedie models, and the geometry of discrete probability distributions.</p></section>
+<section id="research"><h2>Research</h2><p>Tensor factorization, statistical divergences, Tweedie models, probability geometry and formal proofs in Lean.</p></section>
 <section id="about"><h2>About</h2><p>My background is in computer engineering and biomedical engineering. My doctoral research in machine learning focused on generalized tensor factorization.</p></section>
 <footer>Y. Kenan Yılmaz <a href="https://orcid.org/0009-0003-0368-556X">ORCID 0009-0003-0368-556X ↗</a></footer>
 </div></main>
